@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harmonichemomancer.github.io/fromstutterfix-from-software-stutter-stutter/sitemap.xml
